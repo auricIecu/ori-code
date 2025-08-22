@@ -1,0 +1,10 @@
+google-adk>=1.8.0
+google-cloud-aiplatform[agent_engines]>=1.96.0
+google-auth==2.40.3
+llama-index>=0.12
+python-dotenv
+debugpy # Required for debugging.
+pydantic>=2.10.2
+pydantic-settings==2.9.1
+fastapi>=0.115.0
+uvicorn[standard]>=0.34.2
